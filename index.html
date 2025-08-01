@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday!</title>
+  <style>
+    /* Google Fonts for a nice look */
+    @import url('https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@400;700&display=swap');
+
+    /* NEW -- Keyframe animations */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.05);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    body {
+      background: linear-gradient(to right, #6dd5ed, #2193b0);
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      max-width: 500px;
+      width: 100%;
+      /* NEW -- Applying the fade-in animation */
+      animation: fadeIn 1s ease-out;
+    }
+    
+    .birthday-photo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%; /* This makes the photo circular */
+      border: 5px solid #fff;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      object-fit: cover; /* This prevents the image from looking stretched */
+      margin-top: 15px;
+    }
+
+    h1 {
+      font-family: 'Lobster', cursive;
+      color: #ff4757;
+      font-size: 3em;
+      margin-bottom: 0;
+      /* NEW -- Applying the pulse animation */
+      animation: pulse 2.5s infinite ease-in-out;
+    }
+
+    h3 {
+      color: #3742fa;
+      font-size: 1.5em;
+      margin-top: 10px;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .details {
+      font-weight: 700;
+      color: #2193b0;
+    }
+
+    .from {
+      margin-top: 25px;
+      font-size: 1em;
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Birthday Party 🥳</h1>
+
+    <h3>Happy Birthday Chandan!</h3>
+    <img class="birthday-photo" src="chandan.jpg" alt="A photo for the birthday">
+    
+    <p>
+      Today is the birthday of Chandan Senapati, Topper of our Section.
+    </p>
+
+    <p class="details">
+      We are coming! Get ready birthday boy 🤪
+      <br>
+      at 12:00
+    </p>
+
+    <p class="from">
+      from - ******* you know me right 😎
+    </p>
+
+  </div>
+
+</body>
+</html>
